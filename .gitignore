@@ -2,3 +2,5 @@
 vector_db/
 downloades/
 logs/
+__pycache__/
+*.pyc
